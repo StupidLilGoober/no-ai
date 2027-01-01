@@ -9,7 +9,7 @@ AI actively hinders the creative process that goes into programming. Ignoring
 the ethical, legal, environmental and safety concerns 
 ([you should read this](https://codeberg.org/ethical-foss/ai-free-foss-alternatives/src/branch/main/why_not_llms.md)),
 AI often over-complicates code for more-or-less no reason, making coding
-harder than easier.
+harder rather than easier.
 
 ---
 
