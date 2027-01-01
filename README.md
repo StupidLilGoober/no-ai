@@ -13,4 +13,4 @@ harder rather than easier.
 
 ---
 
-> Dominic Kolp, 2026 - contact@domkolp.com
+> Dominic Kolp, 2027 - contact@domkolp.com
